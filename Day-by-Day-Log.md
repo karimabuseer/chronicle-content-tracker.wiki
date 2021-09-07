@@ -14,7 +14,10 @@ As day two started, we knew that our main focus would be to get our primaryroute
 
 After a brief break where we all had time to research and decide on a suitable framework, we settled on Puppeteer - a Google developed Jest extension. We set it up, and managed to succesfully test our home route. We then split into the two teams; one created the index route for books. The second did the same for users. The latter team went on to develop CRUD routes for users, whereas the former proceeded to investigate an appropriate ORM to serve the CRUD routes being created. We settled on Sequelize, and created the migrations and models using the following commands (with the table names and column names being informed by the CRC cards we had made on the prior day). The following commands helped us create what we needed: 
 `- sequelize model:create --name user --attributes user_name:string,email:string,encrypted_password:string`
+
 `- sequelize model:create --name users_books --attributes user_id:integer,book_id:integer,encrypted_password:string,status:string,rating:integer`
+
 `- sequelize model:create --name books --attributes book_title:string,book_author:string,book_genre:string,book_isbn:integer,publishing_date:date,cover_art:string`
+
 
 We then decided to call it a day, with a few things on the agenda. Primarily, for day 3 we wanted an MVP sorted - which meant creating a database, linking it to our CRUD routes and creating CRUD routes for books. 
