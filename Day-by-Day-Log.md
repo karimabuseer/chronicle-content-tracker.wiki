@@ -7,4 +7,10 @@ We then proceeded to start work on deciding what tech stack we'd want to use! In
 
 We knew we wanted to use Node.js to run server side Javascript, and whilst we initially planned on writting custom routes, we decided it wouldn't be worth the time saved when compared to using a framework. We chose Express.js for our framework.
 
-With the tech-stack decided, we then proceeded to continue our planning stage - writing the user stories we thought would be necessary for a MVP. We used these user stories to then finally create a Trello board and start generating tickets. With Trello in place, we created the repository for our project, and initialized Jest using Yarn as our package manager. We then divvied out tickets, ready to crack on during Day 2.
+With the tech-stack decided, we then proceeded to continue our planning stage - writing the user stories we thought would be necessary for a MVP. We used these user stories to then finally create a Trello board and start generating tickets. With Trello in place, we created the repository for our project, and initialized Jest using Yarn as our package manager. We then divvied out tickets, ready to crack on during day two. 
+
+## Day 2.
+- Creating routes
+- Feature testing
+- Feature testing to auto start up a server
+- Deciding on an ORM
