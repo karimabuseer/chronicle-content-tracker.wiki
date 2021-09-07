@@ -14,3 +14,4 @@ With the tech-stack decided, we then proceeded to continue our planning stage - 
 - Feature testing
 - Feature testing to auto start up a server
 - Deciding on an ORM
+sequelize model:create --name Classroom --attributes class_name:string
