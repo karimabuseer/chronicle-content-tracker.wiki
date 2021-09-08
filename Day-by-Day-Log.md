@@ -20,4 +20,11 @@ After a brief break where we all had time to research and decide on a suitable f
 `- sequelize model:create --name books --attributes book_title:string,book_author:string,book_genre:string,book_isbn:integer,publishing_date:date,cover_art:string`
 
 
-We then decided to call it a day, with a few things on the agenda. Primarily, for day 3 we wanted an MVP sorted - which meant creating a database, linking it to our CRUD routes and creating CRUD routes for books. 
+We then decided to call it a day, with a few things on the agenda. Primarily, for day 3 we wanted an MVP sorted - which meant creating a database, linking it to our CRUD routes and creating CRUD routes for books.
+
+## Day 3
+- Made changes to table names
+- Created CRUD routes
+- Created signup etc mockups
+- Made route
+- Made other route
