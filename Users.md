@@ -2,14 +2,14 @@
 
 ### Overview
 
-Routes allow us to connect pages and elements on pages together. When writing routes it is important to adhere too RESTful conventions, which allows the code to be architecturally sound. A primary use for our user routes is to allow user profiles to be created, updated, read and deleted. These routes also need to then send this information to a database where it can be stored. Before writing any of these routes we made sure to create feature tests for them, using Jest and Puppeteer.
+Routes allow us to connect pages and elements on pages together. When writing routes it is important to adhere to RESTful conventions, which allow the code to be architecturally sound. A primary use for our user routes is to allow user profiles to be created, updated, read and deleted. These routes also need to then send this information to a database where it can be stored. Before writing any of these routes we made sure to create feature tests for them, using Jest and Puppeteer.
 
 ### Technologies used
 
 - Express
-- Node
+- Node.js
 - Postgres 
-- Javascript
+- JavaScript
 - Sequelize 
 - Jest
 - Puppeteer 
