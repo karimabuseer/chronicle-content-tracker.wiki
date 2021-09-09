@@ -1,6 +1,36 @@
 ## Routes
 
-For the user sign up and login pages, we first had to create a new user route - accessed via **users/new** - which takes the user to a sign up page. Like most sign up pages, we needed a form for the users details and in order to increase productivity while making our code more readable, we decided to use Pug.js, a template engine that compiles to HTML and has a simplified syntax. This is easily done by adding a _layout.pug_ file consisting of a header and footer (read [this article](https://www.iamtimsmith.com/blog/using-the-pug-templating-engine-part-3-layouts/) for a detailed walkthrough). 
+### Overview
 
-Now that we have the form, we can begin writing our test to check that the form is actually displayed on the page. Once this is done, we repeat the same steps for the login route and form.
+Routes allow us to connect pages and elements on pages together. When writing routes it is important to adhere too RESTful conventions, which allows the code to be architecturally sound. A primary use for our user routes is to allow user profiles to be created, updated, read and deleted. These routes also need to then send this information to a database where it can be stored. Before writing any of these routes we made sure to create feature tests for them, using Jest and Puppeteer.
+
+### Technologies used
+
+- Express
+- Node
+- Postgres 
+- Javascript
+- Sequelize 
+- Jest
+- Puppeteer 
+
+### Implementation 
+
+- The first thing we did was plan out our routes using diagrams so that we could visualise the network flow and the types of requests that we would need to send.
+- Next, we used the Express generate command to set up the appropriate directories and files for our MVC in book routes. (Subsequent route files were also set up for users by default with the express command.)
+- We made sure that we had the correct routes in our app file and in our routes file.
+- Next we made the view with a form to submit data for user sign up (email, username and password.)
+- We then linked the submit button to the RESTful '/new' route.
+- Now that our routes allowed us to submit params as a POST request, we now needed the data to be saved to a database.
+- To do this we had to use a ORM (object relational mapping) tool so that we could wrap our data in objects and push them to the database.
+- We used Sequelize for this.
+- We followed the docs and began by setting up our migrations and assigning user roles in our config files.
+- Then we charted out the relationships between the different databases and the foreign keys.
+- Next we added methods to our controllers, such as add (pushes our params into the database), and verify (checks database for correct params.)
+
+### Next steps
+
+- We're aiming to use passport to store user login across the website. 
+- We then need to set up a route to user profile pages, where users can update their information, view other users or delete their account.
+
 
