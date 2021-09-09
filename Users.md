@@ -29,7 +29,7 @@ Routes allow us to connect pages and elements on pages together. When writing ro
 - Then we charted out the relationships between the different databases and the foreign keys.
 - Next we added methods to our controllers, such as add (pushes our params into the database), and verify (checks database for correct params.)
 
-### Validation
+### Authentication
 
 - To authenticate requests, Passport was used as middleware for Express and Node.js. The "passport-local" strategy was chosen which conveniently integrates username and password authentication into the application.
 - Passport was added to the dependencies.
