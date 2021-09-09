@@ -12,7 +12,8 @@ Routes allow us to connect pages and elements on pages together. When writing ro
 - JavaScript
 - Sequelize 
 - Jest
-- Puppeteer 
+- Puppeteer
+- Passport 
 
 ### Implementation 
 
@@ -28,9 +29,13 @@ Routes allow us to connect pages and elements on pages together. When writing ro
 - Then we charted out the relationships between the different databases and the foreign keys.
 - Next we added methods to our controllers, such as add (pushes our params into the database), and verify (checks database for correct params.)
 
-### Next steps
+### Validation
 
-- We're aiming to use passport to store user login across the website. 
+- To authenticate requests, Passport was used as middleware for Express and Node.js. The "passport-local" strategy was chosen which conveniently integrates username and password authentication into the application.
+- Passport was added to the dependencies.
+
+### Next Steps
+
 - We then need to set up a route to user profile pages, where users can update their information, view other users or delete their account.
 
 
