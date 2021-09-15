@@ -8,6 +8,7 @@ Welcome to the chronicle-content-tracker wiki! This wiki will tell you about our
 * [PostgreSQL](https://www.postgresql.org/)
 * [Sequelize](http://sequelize.org/)
 * [Passport](http://www.passportjs.org/)
+* [Nodemon](https://nodemon.io/)
 
 ### Testing
 * [Jest](https://jestjs.io/)
